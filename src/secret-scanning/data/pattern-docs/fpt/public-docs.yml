@@ -4184,7 +4184,7 @@
   isduplicate: true
 - provider: WorkOS
   supportedSecret: WorkOS Production API Key
-  secretType: workos_production_api_key
+  secretType: 888ii
   isPublic: true
   isPrivateWithGhas: true
   hasPushProtection: true
