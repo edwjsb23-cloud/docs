@@ -1,22 +1,19 @@
 ---
 title: Quickstart for repositories
-type: quick_start
 redirect_from:
   - /create-a-repo
   - /articles/create-a-repo
   - /github/getting-started-with-github/create-a-repo
   - /github/getting-started-with-github/quickstart/create-a-repo
   - /get-started/quickstart/create-a-repo
-intro: 'Learn how to create a new repository and commit your first change in 5 minutes.'
+intro: Learn how to create a new repository and commit your first change in 5 minutes.
 versions:
   fpt: '*'
   ghes: '*'
   ghec: '*'
-topics:
-  - Pull requests
-  - Issues
-  - Notifications
-  - Accounts
+contentType: get-started
+category:
+  - Create and set up a repository
 ---
 ## Create a repository
 
@@ -27,7 +24,7 @@ topics:
 {% data reusables.repositories.create_new %}
 1. Type a short, memorable name for your repository. For example, "hello-world".
 
-   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in dark orange.](/assets/images/help/repository/create-repository-name.png)
+   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello" and is outlined in dark orange.](/assets/images/help/repository/create-repository-name.png)
 1. Optionally, add a description of your repository. For example, "My first repository on {% data variables.product.github %}."
 {% data reusables.repositories.choose-repo-visibility %}
 {% data reusables.repositories.initialize-with-readme %}

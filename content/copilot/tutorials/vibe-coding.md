@@ -2,12 +2,11 @@
 title: Vibe coding with GitHub Copilot
 shortTitle: Vibe coding
 intro: 'Create an application without writing any code yourself.'
-topics:
-  - Copilot
 versions:
   feature: copilot
 contentType: tutorials
 category:
+  - Rapid prototyping
   - Author and optimize with Copilot
 ---
 
@@ -37,11 +36,11 @@ There are many variables that may affect how long you might take to complete thi
 ## Prerequisites
 
 Before getting started you must have the following:
-* A [{% data variables.product.prodname_copilot %} subscription plan](/copilot/about-github-copilot/subscription-plans-for-github-copilot).
+* A [{% data variables.product.prodname_copilot %} subscription plan](/copilot/get-started/plans).
 * One of these IDEs:
   * {% data variables.product.prodname_vscode %}
-  * Any JetBrains IDE that supports {% data variables.product.prodname_copilot_short %}, with the {% data variables.product.prodname_copilot %} extension for JetBrains installed. See [AUTOTITLE](/copilot/how-tos/set-up/install-copilot-extension?tool=jetbrains).
-* Some experience of using {% data variables.copilot.copilot_chat_short %} in either {% data variables.product.prodname_vscode %} or JetBrains. If you've never used {% data variables.copilot.copilot_chat_short %} before, see [AUTOTITLE](/copilot/how-tos/chat-with-copilot/chat-in-ide).
+  * Any JetBrains IDE that supports {% data variables.product.prodname_copilot_short %}, with the {% data variables.product.prodname_copilot %} extension for JetBrains installed. See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains).
+* Some experience of using {% data variables.copilot.copilot_chat_short %} in either {% data variables.product.prodname_vscode %} or JetBrains. If you've never used {% data variables.copilot.copilot_chat_short %} before, see [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide).
 
 ## Preparation
 
@@ -72,9 +71,9 @@ We'll create a time-tracking app in a new {% data variables.product.github %} re
 1. Choose a model from the models dropdown.
 
    > [!NOTE]
-   > The responses referred to in this tutorial were received while using Claude Sonnet 4.5. Other models will respond differently, but you should get roughly similar results. Claude Sonnet 4.5 is a good choice, if it's available, as it provides useful commentary in the chat view, explaining what it is doing, and giving detailed summaries when it has finished coding.
+   > The responses referred to in this tutorial were received while using {% data variables.copilot.claude_sonnet_45 %}, which has since been retired. Other models will respond differently, but you should get roughly similar results.
    >
-   > If Claude Sonnet 4.5 is not available, set the model to **Auto** or select a model of your choice.
+   > Set the model to **Auto**, or select a model of your choice.
 
 1. Enter this prompt in the chat:
 
@@ -160,7 +159,7 @@ You can now start planning for an initial implementation of your application. It
    - Time display: Show elapsed time as HH:MM. Don't track seconds.
    - Unassigned tasks: I've changed my mind. All tasks should be associated with a project, but there should be a built-in project called "No Project" (which the user can't delete or rename). All tasks should be associated with this project until the user chooses another project.
 
-   If the user is changing tasks for the same project then they should be able to do this will one click (assuming the new task has already been defined). If they are doing the same task but for a different project, this should also be possible to change with one click (assuming the new project is already defined). If they want to track time for a different task in a different project then they should be able to do this with 2 clicks.
+   If the user is changing tasks for the same project then they should be able to do this with one click (assuming the new task has already been defined). If they are doing the same task but for a different project, this should also be possible to change with one click (assuming the new project is already defined). If they want to track time for a different task in a different project then they should be able to do this with 2 clicks.
    ```
 
    {% data variables.product.prodname_copilot_short %} may respond with further questions for your consideration.
@@ -185,7 +184,7 @@ You can now start planning for an initial implementation of your application. It
 
 1. Keep your chat conversation open, as {% data variables.product.prodname_copilot_short %} will use this in the next series of steps.
 
-## Building your application with {% data variables.copilot.copilot_coding_agent %}
+## Building your application with {% data variables.product.prodname_copilot_short %}
 
 When you think the plan contains enough detail:
 
@@ -385,7 +384,7 @@ After working with {% data variables.product.prodname_copilot_short %} to build,
    * **In JetBrains IDEs:** in agent mode of {% data variables.copilot.copilot_chat_short %}, submit a prompt such as:
 
      ```copilot copy
-     Analyze this codebase and create or update `.github/copilot-instructions.md` to guide AI coding agents.
+     Analyze this codebase and create or update `.github/copilot-instructions.md` to guide AI agents.
 
      Discover essential knowledge for immediate productivity:
      - Architecture: major components, service boundaries, data flows, and structural decisions
@@ -414,4 +413,3 @@ After working with {% data variables.product.prodname_copilot_short %} to build,
 
 * Continue iterating on this project, making improvements to your time tracker.
 * Using the same methodology, create another application.
-* Find out about another way you can create applications without writing the code yourself. See [AUTOTITLE](/copilot/concepts/spark).

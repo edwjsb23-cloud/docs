@@ -5,10 +5,9 @@ versions:
   fpt: '*'
   ghes: '*'
   ghec: '*'
-topics:
-  - Issues
 children:
   - /about-issues
+  - /about-issue-statuses
   - /quickstart
   - /planning-and-tracking-work-for-your-team-or-project
 ---
